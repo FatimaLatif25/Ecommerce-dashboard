@@ -1,0 +1,39 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Laptop",
+      "price": 999.99,
+      "quantity": 20,
+      "sales": 15
+    },
+    {
+      "id": 2,
+      "name": "Smartphone",
+      "price": 699.99,
+      "quantity": 50,
+      "sales": 30
+    },
+    {
+      "id": 3,
+      "name": "Headphones",
+      "price": 199.99,
+      "quantity": 100,
+      "sales": 45
+    },
+    {
+      "id": 4,
+      "name": "Monitor",
+      "price": 249.99,
+      "quantity": 25,
+      "sales": 18
+    },
+    {
+      "id": 5,
+      "name": "Keyboard",
+      "price": 49.99,
+      "quantity": 150,
+      "sales": 70
+    }
+  ]
+}
