@@ -7,6 +7,7 @@ import ProductList from "../pages/products/ProductList"
 import Registration from "../pages/Registration"
 import Marketing from "../pages/Marketing"
 import Analytics from "../pages/Analytics"
+import AddEditProduct from "../pages/products/AddEditProduct"
 
 function router() {
   return (
@@ -26,6 +27,10 @@ function router() {
             <Route
               path="/dashboard/products/product-list"
               element={<ProductList />}
+            />
+             <Route
+              path="/dashboard/products/add-product"
+              element={<AddEditProduct />}
             />
             <Route path="/dashboard/marketing" element={<Marketing />} />
             <Route path="/dashboard/analytics" element={<Analytics />} />
